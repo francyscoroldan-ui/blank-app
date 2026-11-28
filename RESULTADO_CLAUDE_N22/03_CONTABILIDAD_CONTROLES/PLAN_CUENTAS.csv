@@ -1,0 +1,42 @@
+codigo,nombre,tipo,naturaleza,uso
+1101,Caja chica,Activo,Deudora,Efectivo menor; hoy sin uso (negocio digital)
+1102,Banco cuenta empresa (operación),Activo,Deudora,Unica cuenta propia de la empresa; solo dinero de la empresa
+1103,Pasarela - saldo por liquidar,Activo,Deudora,Neto cobrado por la pasarela y aun no abonado al banco (puede quedar acreedor si la pasarela retiene mas de lo que debe)
+1104,Clientes por cobrar,Activo,Deudora,Ventas a credito o accesos en gracia con cobro pendiente
+1105,IVA credito fiscal,Activo,Deudora,IVA soportado recuperable (DL 825 art 23); NO VERIFICADO si el contribuyente es afecto
+1106,Gastos pagados por anticipado,Activo,Deudora,Dominio anual y otros servicios pagados de periodos futuros
+1107,Contracargos en disputa por recuperar,Activo,Deudora,Monto retenido por la pasarela mientras se resuelve la disputa
+1108,Cuentas por cobrar a afiliados,Activo,Deudora,Comisiones ya pagadas que se deben recuperar (clawback) por reembolso/contracargo
+1109,Banco fondos de terceros (PulgaMercado),Activo,Deudora,SOLO escenario futuro; cuenta segregada; nunca es caja disponible
+1201,Equipos computacionales,Activo,Deudora,Activo fijo neto de IVA recuperable; sobre umbral de activacion
+1202,Depreciacion acumulada equipos,Activo,Acreedora,Cuenta regularizadora de 1201
+2101,Proveedores y cuentas por pagar,Pasivo,Acreedora,Compras devengadas no pagadas (nacionales y del exterior en moneda extranjera convertida)
+2102,IVA debito fiscal,Pasivo,Acreedora,IVA de ventas (DL 825 art 14 tasa 19%); rebajas por notas de credito (art 21)
+2103,Comisiones de afiliados por pagar,Pasivo,Acreedora,Comision devengada aun no pagada
+2104,Ingresos diferidos (suscripciones),Pasivo,Acreedora,Cobrado por periodos de servicio aun no prestados
+2105,Reembolsos a clientes por pagar,Pasivo,Acreedora,Devoluciones aprobadas y no ejecutadas
+2106,Cuenta por pagar al dueño,Pasivo,Acreedora,Gastos de la empresa pagados por el dueño a reembolsar
+2107,Prestamo del dueño,Pasivo,Acreedora,Fondos prestados por el dueño con pacto de devolucion (contrato escrito)
+2108,Dinero de terceros por pagar (PulgaMercado),Pasivo,Acreedora,SOLO escenario futuro; deuda con vendedores; no es ingreso
+2109,IVA por pagar (F29),Pasivo,Acreedora,Debito menos credito del mes pendiente de pago
+2110,Retenciones por pagar,Pasivo,Acreedora,Retenciones sobre honorarios u otras; tasa NO VERIFICADA (parametro)
+3101,Capital aportado,Patrimonio,Acreedora,Aportes del dueño sin pacto de devolucion
+3102,Retiros del dueño,Patrimonio,Deudora,Retiros personales; no son gasto
+3103,Resultados acumulados,Patrimonio,Acreedora,Resultados de ejercicios cerrados
+4101,Ingresos por suscripciones GENIO.OS,Ingreso,Acreedora,Devengado dia a dia sobre el periodo servido (neto de IVA)
+4102,Ingresos por licencias GENIO Personal,Ingreso,Acreedora,Licencia unica reconocida a la entrega (supuesto sin obligaciones posteriores)
+4103,Devoluciones descuentos y contracargos,Ingreso,Deudora,Contra-ingreso por devoluciones/contracargos de ingresos ya devengados
+4104,Ingresos por tarifa de intermediacion (futuro),Ingreso,Acreedora,SOLO escenario futuro; unicamente la tarifa de GENIO
+4201,Ganancia por diferencia de cambio,Ingreso,Acreedora,Diferencias favorables entre registro y pago en moneda extranjera
+5101,Costo de nube y APIs,Gasto,Deudora,Costo directo del servicio conectado (USD convertido a CLP)
+5102,Comisiones de pasarela y medios de pago,Gasto,Deudora,Comision neta de IVA retenida por la pasarela
+5103,Comisiones de afiliados,Gasto,Deudora,Comision devengada por ventas atribuidas
+5104,Cargos por disputas de contracargo,Gasto,Deudora,Cargo fijo de la pasarela por disputa
+6101,Dominios y hosting,Gasto,Deudora,Amortizacion mensual del dominio anual
+6102,Honorarios y servicios profesionales,Gasto,Deudora,Contador abogado diseñador; hoy sin uso en ejemplos
+6103,Depreciacion del ejercicio,Gasto,Deudora,Depreciacion contable lineal
+6104,Gastos de operacion y herramientas,Gasto,Deudora,Herramientas software y otros gastos de operacion
+6105,Gastos preoperativos / previos a formalizacion,Gasto,Deudora,Gastos anteriores al inicio de actividades; tratamiento tributario NO VERIFICADO (LIR art 31 N 9)
+6106,Perdida por diferencia de cambio,Gasto,Deudora,Diferencias desfavorables entre registro y pago en moneda extranjera
+6107,IVA no recuperable,Gasto,Deudora,IVA soportado sin derecho a credito
+6108,Gastos bancarios,Gasto,Deudora,Mantencion y comisiones bancarias; hoy sin uso en ejemplos

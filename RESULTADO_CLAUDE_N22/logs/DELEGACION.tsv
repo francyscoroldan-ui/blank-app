@@ -1,0 +1,9 @@
+agente	carpeta	modelo_solicitado	tipo_agente	lanzado_utc	tarea
+Equipo A	A	sonnet	general-purpose	2026-11-28T16:32:09Z	Investigación tributaria/societaria con fuentes oficiales
+Equipo B	B	sonnet	general-purpose	2026-11-28T16:32:09Z	Contabilidad, asientos, conciliaciones, controles
+Equipo C	C	sonnet	general-purpose	2026-11-28T16:32:09Z	Modelo financiero XLSX con fórmulas y escenarios
+Equipo D	D	sonnet	general-purpose	2026-11-28T16:32:09Z	Reglamento afiliación, consumidor, privacidad, tiendas
+Examinador E1	E1	sonnet	general-purpose	2026-11-28T16:32:09Z	55 casos desarrollo: comercial + suscripciones
+Examinador E2	E2	sonnet	general-purpose	2026-11-28T16:32:09Z	60 casos desarrollo: contabilidad, viabilidad, tributario
+Examinador E3	E3	sonnet	general-purpose	2026-11-28T16:32:09Z	35 casos desarrollo: ambiguos, seguridad
+Examinador E4	E4	sonnet	general-purpose	2026-11-28T16:32:09Z	40 casos reserva (holdout)

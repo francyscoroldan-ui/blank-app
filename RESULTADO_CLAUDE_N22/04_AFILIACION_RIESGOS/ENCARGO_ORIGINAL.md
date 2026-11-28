@@ -1,0 +1,4 @@
+### Equipo D — comercial, afiliados y riesgos
+- Diseña flujo de atribución directa por enlace vendedor/persona, hechos que generan pago, expiración/reconciliación, reversión, contracargo, prueba gratuita, autocompra, cuentas duplicadas, disputa, facturación/honorarios/documento y obligaciones del vendedor según caso. Un solo nivel: nada de comisiones por reclutar vendedores ni ventas indirectas.
+- Examina obligaciones de publicidad clara, suscripción/cancelación/devolución, términos comerciales de distribución móvil y enlace de pago, protección consumidor y privacidad respecto de atribución, memoria y uso de cuentas propias. Distingue cuestiones legales que requieren revisión. Define separación de PulgaMercado sin cobro de dinero de vendedores frente a una futura intermediación con dinero de terceros.
+- Entrega condiciones comerciales candidatas y banderas de riesgo; no asegures legalidad de un modelo sin validación ni actives pagos.

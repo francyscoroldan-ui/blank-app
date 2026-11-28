@@ -1,0 +1,25 @@
+cuenta,nombre,suma_debe,suma_haber,saldo_deudor,saldo_acreedor
+1102,Banco cuenta empresa (operación),265093,161000,104093,0
+1103,Pasarela - saldo por liquidar,23000,21125,1875,0
+1104,Clientes por cobrar,300000,0,300000,0
+1105,IVA credito fiscal,24911,24911,0,0
+1106,Gastos pagados por anticipado,10084,840,9244,0
+1201,Equipos computacionales,100000,0,100000,0
+2101,Proveedores y cuentas por pagar,0,21780,0,21780
+2102,IVA debito fiscal,53969,53969,0,0
+2103,Comisiones de afiliados por pagar,1000,4000,0,3000
+2104,Ingresos diferidos (suscripciones),9867,15126,0,5259
+2105,Reembolsos a clientes por pagar,2032,2032,0,0
+2106,Cuenta por pagar al dueño,30000,30000,0,0
+2107,Prestamo del dueño,0,50000,0,50000
+2109,IVA por pagar (F29),0,28095,0,28095
+3101,Capital aportado,0,200000,0,200000
+4101,Ingresos por suscripciones GENIO.OS,0,4798,0,4798
+4102,Ingresos por licencias GENIO Personal,0,257143,0,257143
+5101,Costo de nube y APIs,11780,0,11780,0
+5102,Comisiones de pasarela y medios de pago,840,0,840,0
+5103,Comisiones de afiliados,4000,1000,3000,0
+6101,Dominios y hosting,840,0,840,0
+6104,Gastos de operacion y herramientas,8403,0,8403,0
+6105,Gastos preoperativos / previos a formalizacion,30000,0,30000,0
+,TOTALES,875819,875819,570075,570075

@@ -1,0 +1,11 @@
+# Bitácora del director (sesión principal)
+- Extraído ZIP; hashes de los 3 .md coinciden con SHA256_ENTREGA.txt.
+- curl a www.sii.cl bloqueado por proxy (403 "no rule allows host"); WebSearch sí funcionaba; web-fetch a sii.cl falló por DNS.
+- Se creó (con aprobación del usuario por prompt de la plataforma) un entorno personal "blank-app" con 20 hosts oficiales/plataformas permitidos y se cambió la red de esta sesión. Re-prueba: sii.cl 200, registrodeempresasysociedades.cl 200, dt.gob.cl 200, bcn.cl/leychile 401 sin User-Agent.
+- Carpetas aisladas por agente con sólo MODELO_NEGOCIO_SANITIZADO.md, ENCARGO_ORIGINAL.md (sección del equipo extraída literalmente de EMPIEZA_AQUI.md), RESTRICCIONES.md comunes y, para examinadores, CONTRATO_BENCHMARK.md.
+- Lanzados 8 agentes en paralelo (ver DELEGACION.tsv). Limitación de aislamiento: los subagentes comparten sistema de archivos; el aislamiento se impone por instrucción (leer sólo su carpeta), no por sandbox. Se verificará a posteriori que no citen archivos ajenos.
+- Equipo D entregó; reportó SII/Google Play inaccesibles (usó WebFetch, que no pasa por el proxy). Director comprobó con curl que sí responden y reanudó D (misma instancia) para completar verificación. D reporta: un intento suyo de usar un parámetro de API key fue denegado por el clasificador de permisos y no se repitió. SERNAC: conexión establece túnel pero no completa (000) — queda NO VERIFICADO.
+- VAL (haiku) y AUD (opus) informaron que el sistema les impidió escribir sus reportes .md; el director los compuso/transcribió marcando la procedencia. Material con valores de reserva movido a RESERVA_CONFIDENCIAL/.
+- Ronda de correcciones v1.1 enviada a A, B, C, D, E1-E4 (~17:00 UTC). Las 8 ejecuciones fallaron por límite de uso de 5 horas de la cuenta (HTTP 429, modelo enviado claude-sonnet-5-5; reinicio 21:20 UTC). Verificado: ningún entregable alcanzó a modificarse (sólo descargas en fuentes/ de E1-E3).
+- 2026-11-28T21:21:14Z: límite restablecido; el usuario escribió "Continúa"; se reanudaron las 8 instancias con SendMessage (mismo contexto).
+- v1.1 examen: VAL unió y selló 193 casos (salida_v1_1). VAL discrepó en los 3 casos nuevos por usar tasas no verificadas; el director los reprodujo con tasas verificadas: 9/9 coinciden (DIR/REPRO_DIRECTOR_CASOS_NUEVOS.md).

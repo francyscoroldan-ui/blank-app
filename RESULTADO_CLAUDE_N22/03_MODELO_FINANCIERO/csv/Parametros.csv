@@ -1,0 +1,89 @@
+"PARÁMETROS (todas las entradas editables en amarillo; Adverso = columna D, usado en hojas Adv_* y modo=1). Redondeo: todo importe en CLP usa ROUND(x,0) (mitad hacia arriba); clientes se mantienen fraccionarios.",,,,,
+Estados: VERIFICADO (fuente oficial consultada) / SUPUESTO / NO VERIFICADO / PENDIENTE (decisión o verificación profesional). Nada aquí es dictamen legal ni tarifa aprobada.,,,,,
+ID,Concepto,Base,Adverso,Unidad,Fuente / estado
+,"1. Precios, IVA y canal",,,,
+precio_os,Precio lista GENIO.OS por mes,3000,,CLP/mes,PROPUESTA DEL FUNDADOR (no compromiso)
+precio_p,Precio lista GENIO Personal (compra única),3000,,CLP,PROPUESTA DEL FUNDADOR (no compromiso)
+precio_final,1 = precio de lista es PRECIO FINAL con IVA incluido; 0 = precio es NETO y se agrega IVA,1,,switch 0/1,PENDIENTE (decisión fundador)
+iva,Tasa IVA Chile,0.19,,fracción,"VERIFICADO: DL 825 art. 14 (BCN idNorma=6369, obtxml), consulta 2026-11-28"
+afecto,1 = la venta está afecta a IVA (BASE); 0 = no afecta (solo aplicable si un contador confirma exención o exportación de servicios),1,,switch 0/1,"Base 1: el equipo tributario del director informa hecho gravado (DL 825 art. 2 N°2, definición amplia de servicio); no verificado por Equipo C contra texto. El valor 0 es NO VERIFICADO; PENDIENTE contador"
+share_tienda,Proporción de ventas por tienda móvil (resto: venta directa con pasarela),0,0.5,fracción,SUPUESTO; canal no decidido; PENDIENTE verificar que se permita cobrar por la vía elegida
+tienda_pct,Comisión tienda móvil sobre monto cobrado,0.15,0.3,fracción,"Base 15%: VERIFICADO parcial: Apple Small Business Program (developer.apple.com/app-store/small-business-program, 2026-11-28; <=1 M USD) y Google Play suscripciones 15% / primeros 1 M USD (support.google.com/googleplay/android-developer/answer/112622, 2026-11-28; aplicabilidad a Chile y a compra única NO CONFIRMADA). Adverso 30%: tarifa estándar NO VERIFICADA en la fuente Apple consultada"
+pasarela_pct,Comisión pasarela de pago local (% sobre cobrado) - se declara NETA de IVA (el IVA de la comisión se suma según pas_iva_rec),0.035,0.05,fracción,NO VERIFICADO (supuesto de trabajo): tarifa real depende de contrato; no consultada
+pasarela_fijo,Cargo fijo pasarela por transacción,0,50,CLP/tx,NO VERIFICADO (supuesto de trabajo)
+fee_quien,"Quién asume cargos de plataforma/pasarela: 1 = GENIO (descontado de remesa); 2 = consumidor (recargo, GENIO neutral)",1,,1 o 2,PENDIENTE (decisión fundador)
+pas_iva_rec,IVA de la comisión de pasarela es recuperable como crédito fiscal (1/0). 0 = costo: 105 pasa a 125 por 3.000,0,,switch 0/1,SUPUESTO conservador 0; PENDIENTE contador (depende del inicio de actividades y de la factura de la pasarela)
+tienda_iva,Google/Apple aplican IVA 19% sobre su cuota de servicio (1/0): ocurre si el desarrollador no está registrado en IVA,1,,switch 0/1,"VERIFICADO (Google): support.google.com/googleplay/android-developer/answer/138000, consulta 2026-11-28: en Chile el desarrollador debe determinar, cobrar y remesar el IVA de sus ventas y, si no está registrado, Google aplica 19% de IVA a su cuota. Apple: NO VERIFICADO. Base 1 = no registrado aún"
+nube_sin_cred,"IVA de proveedores de nube/IA extranjeros sin crédito (1/0): antes del inicio de actividades el proveedor recarga IVA y es costo; con inicio, Factura de Compra con débito = crédito (0)",1,,switch 0/1,Informado por el equipo tributario del director; PENDIENTE contador. Efecto: +19% sobre los costos de nube (400 -> 476)
+cb_fee,Cargo por contracargo (fraude) por caso,5000,,CLP/caso,NO VERIFICADO (supuesto de trabajo)
+,2. Estructura de clientes (sin doble conteo),,,,
+mix_os,Proporción de clientes únicos que compran SOLO GENIO.OS,0.65,,fracción,SUPUESTO
+mix_p,Proporción de clientes únicos que compran SOLO GENIO Personal,0.3,,fracción,SUPUESTO
+mix_both,Proporción que compra AMBOS (derivada = 1 - solo OS - solo Personal; se cuenta 1 vez como cliente),0.05,,fracción,Fórmula
+share_ref,Proporción de altas atribuibles a enlace directo de vendedor (referidas). El resto NO genera comisión,0.4,0.7,fracción,SUPUESTO (no se supone 100% referido)
+,3. Comisión de afiliado (regla propuesta),,,,
+com_t1,"Comisión por pago confirmado, meses pagados 1..n",1000,,CLP/pago,PROPUESTA DEL FUNDADOR (no compromiso)
+n_t1,Número de meses PAGADOS con comisión alta,3,,meses,PROPUESTA DEL FUNDADOR (no compromiso)
+com_t2,Comisión por pago confirmado después de n meses pagados,500,,CLP/pago,PROPUESTA DEL FUNDADOR (no compromiso) (1/6 del precio)
+com_p,Comisión venta única Personal atribuida directamente,1000,,CLP,PROPUESTA DEL FUNDADOR (no compromiso)
+clawback,1 = la comisión se revierte si hay reembolso/contracargo; 0 = se paga igualmente,1,,switch 0/1,RECOMENDACIÓN (pendiente decidir)
+,4. Dinámica de clientes (mensual),,,,
+churn_ref,"Cancelación voluntaria mensual, cohorte referida OS",0.08,0.14,fracción/mes,SUPUESTO
+churn_nr,"Cancelación voluntaria mensual, cohorte NO referida OS",0.05,0.1,fracción/mes,SUPUESTO
+impago,"Impago mensual (fallo de cobro, pausa involuntaria)",0.02,0.05,fracción/mes,SUPUESTO
+react,Reactivación: fracción de los impagos del mes anterior que vuelve a pagar,0.3,0.1,fracción,SUPUESTO. Regla: reactivados NO reinician el contador de meses pagados (se tratan como tramo 500)
+refund_os,"Reembolso OS (fracción de altas, mes del alta)",0.04,0.12,fracción,SUPUESTO
+refund_p,Reembolso Personal (fracción de ventas),0.04,0.12,fracción,SUPUESTO
+fraud,Contracargo/fraude (fracción de altas y ventas),0.005,0.03,fracción,SUPUESTO
+desc_share,Fracción de clientes OS con descuento,0.1,0.25,fracción,SUPUESTO
+desc_pct,Descuento medio sobre precio lista,0.2,0.3,fracción,SUPUESTO (comisión NO se reduce con descuento)
+rampa,"Rampa de captación: meses hasta alcanzar la tasa plena de altas (altas del mes t = tasa x min(1, t/rampa))",6,9,meses,SUPUESTO (el N del mes 12 se alcanza con esta rampa)
+share_trial,Fracción de altas OS que provienen de una prueba gratuita,0.5,0.5,fracción,SUPUESTO
+conv_prueba,Conversión prueba -> pago,0.15,0.08,fracción,SUPUESTO
+abuso_prueba,Factor de abuso (cuentas múltiples) sobre usuarios de prueba,1,2,x,SUPUESTO
+dias_prueba,Días de uso real por semana de prueba (propuesta: máx. 2),1,2,días/sem,PROPUESTA DEL FUNDADOR (no compromiso) (máx 2); uso medio supuesto
+sem_prueba,Semanas de duración de la prueba,4,6,semanas,SUPUESTO; PENDIENTE (regla de inicio/fin no decidida)
+,5. Costos variables,,,,
+costo_os,Costo IA/cloud por usuario OS de pago activo y mes,400,,CLP/mes,NO VERIFICADO (supuesto de trabajo). No se asume cloud gratis ilimitado
+costo_dia,Costo IA/cloud por día de uso de un usuario de prueba,25,,CLP/día,NO VERIFICADO (supuesto de trabajo)
+ratio_gratis,Usuarios gratuitos activos por usuario OS de pago,2,5,x,SUPUESTO
+costo_gratis,Costo IA/cloud por usuario gratuito y mes,30,,CLP/mes,NO VERIFICADO (supuesto de trabajo)
+costo_pers,Costo de infraestructura por propietario Personal y mes (licencias/actualizaciones),15,,CLP/mes,NO VERIFICADO (supuesto de trabajo) (claves y APIs las paga el comprador)
+cost_mult,Multiplicador de costo IA/cloud,1,2,x,Escenario
+sop_os,Soporte por cliente OS activo y mes,120,,CLP/mes,SUPUESTO
+sop_p_alta,Soporte de alta por licencia Personal nueva,400,,CLP,SUPUESTO
+sop_p_mes,Soporte por propietario Personal y mes,10,,CLP/mes,SUPUESTO
+sop_mult,Multiplicador de soporte,1,1.5,x,Escenario
+,"6. Costos fijos, impuestos, reserva y caja",,,,
+host_base,Hosting fijo base,25000,,CLP/mes,NO VERIFICADO (supuesto de trabajo)
+host_step,Hosting adicional por cada tramo de clientes únicos,40000,,CLP/mes por tramo,NO VERIFICADO (supuesto de trabajo)
+step_size,Tamaño del tramo de hosting,1000,,clientes únicos,SUPUESTO
+asesoria,Asesoría contable mensual,60000,,CLP/mes,NO VERIFICADO (supuesto de trabajo) (honorarios no consultados)
+otros_fijos,"Otros costos fijos (dominio, herramientas, seguros)",20000,,CLP/mes,SUPUESTO
+fixed_mult,Multiplicador de costos fijos,1,1.3,x,Escenario
+inversion,"Costo inicial (mes 1: constitución, marca, puesta en marcha)",500000,,CLP,NO VERIFICADO (supuesto de trabajo); PENDIENTE
+caja_ini,Caja inicial / aporte del fundador,0,,CLP,SUPUESTO: 0 para medir necesidad de financiamiento
+reserva,"Reserva sobre ingreso neto (contingencias, reembolsos)",0.1,,fracción,RECOMENDACIÓN; PENDIENTE
+renta,Provisión de impuesto a la renta sobre resultado positivo,0,,fracción,PENDIENTE: régimen no confirmado; se deja 0 y no se modela
+cred_iva,Fracción de costos fijos con IVA crédito recuperable,0,,fracción,SUPUESTO conservador 0; PENDIENTE contador
+,7. Estructura de reparto propuesta (por 3.000),,,,
+obj_fund,Objetivo fundador,1000,,CLP,PROPUESTA DEL FUNDADOR (no compromiso)
+obj_op,Objetivo operación GENIO (incluye impuestos/cargos cuando alcance),1000,,CLP,PROPUESTA DEL FUNDADOR (no compromiso)
+obj_vend,Objetivo vendedor,1000,,CLP,PROPUESTA DEL FUNDADOR (no compromiso)
+,8. Selector de escenario para la hoja Mensual,,,,
+esc_N,Clientes únicos de pago objetivo al cierre del mes 12 (hoja Mensual),1000,,clientes,"Entrada editable (0, 50, 1000, 2000, 10000...)"
+esc_modo,0 = parámetros Base; 1 = parámetros Adversos (columna D),0,,switch 0/1,Entrada editable
+,9. Derivados (fórmulas),,,,
+iva_ef,IVA efectivo = afecto x tasa,0.19,,fracción,Fórmula
+lista_os,Monto cobrado al cliente OS (con IVA) a precio de lista,3000,,CLP,Fórmula; ROUND a CLP entero
+lista_p,Monto cobrado al cliente Personal (con IVA),3000,,CLP,Fórmula
+asume,1 si GENIO asume cargos de plataforma,1,,switch,Fórmula
+k_pas,Recargo por IVA no recuperable de pasarela = iva_ef x (1 - pas_iva_rec),0.19,,fracción,Fórmula
+k_nube,Recargo por IVA de nube sin crédito = iva_ef x nube_sin_cred,0.19,,fracción,Fórmula
+costo_os_ef,Costo IA/cloud OS efectivo con IVA de nube,476,,CLP/mes,Fórmula (sin redondear; se redondea al agregar)
+costo_gratis_ef,Costo gratuito efectivo con IVA de nube,35.7,,CLP/mes,Fórmula
+costo_dia_ef,Costo por día de prueba efectivo con IVA de nube,29.75,,CLP/día,Fórmula
+costo_pers_ef,Costo infra Personal efectivo con IVA de nube,17.85,,CLP/mes,Fórmula
+pas_pct_ef,"Comisión pasarela efectiva (con IVA no recuperable), base",0.04165,,fracción,Fórmula
+pas_fijo_ef,"Cargo fijo pasarela efectivo, base",0,,CLP/tx,Fórmula
+tienda_pct_ef,"Cuota de tienda efectiva (con IVA sobre cuota), base",0.1785,,fracción,Fórmula

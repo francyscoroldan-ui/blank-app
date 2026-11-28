@@ -1,0 +1,31 @@
+REPARTO 1.000 / 1.000 / 1.000: qué queda realmente por unidad vendida (canal pasarela; GENIO asume cargos según Parametros). No decide por el fundador.,,,,,,,,,,,
+,PRECIO FINAL (3.000 incl. IVA),,,,,,PRECIO NETO + IVA,,,,
+,"OS referido, pagos 1-3","OS referido, pago 4+",OS no referido,Personal referido,Personal no referido,,"OS referido, pagos 1-3","OS referido, pago 4+",OS no referido,Personal referido,Personal no referido
+Precio de lista (CLP),3000,3000,3000,3000,3000,,3000,3000,3000,3000,3000
+"Cobrado al cliente, IVA incluido",3000,3000,3000,3000,3000,,3570,3570,3570,3570,3570
+IVA débito,479,479,479,479,479,,570,570,570,570,570
+Neto sin IVA,2521,2521,2521,2521,2521,,3000,3000,3000,3000,3000
+Cargo pasarela (asumido por GENIO),125,125,125,125,125,,149,149,149,149,149
+Comisión afiliado,1000,500,0,1000,0,,1000,500,0,1000,0
+Costo IA/cloud (OS: pago + gratuitos prorrateados; Personal: infra mensual 1 mes),547,547,547,18,18,,547,547,547,18,18
+Soporte (OS por mes; Personal: alta),120,120,120,400,400,,120,120,120,400,400
+"REMANENTE tras IVA, cargos, comisión y costos variables",729,1229,1729,978,1978,,1184,1684,2184,1433,2433
+  menos objetivo fundador,1000,1000,1000,1000,1000,,1000,1000,1000,1000,1000
+OPERACIÓN DISPONIBLE (tras fundador),-271,229,729,-22,978,,184,684,1184,433,1433
+  objetivo operación (incluye impuestos/cargos),1000,1000,1000,1000,1000,,1000,1000,1000,1000,1000
+Diferencia vs objetivo operación (negativo = déficit),-1271,-771,-271,-1022,-22,,-816,-316,184,-567,433
+Remanente como % del precio cobrado,0.243,0.409666666666667,0.576333333333333,0.326,0.659333333333333,,0.331652661064426,0.471708683473389,0.611764705882353,0.40140056022409,0.681512605042017
+Memo: objetivo vendedor (nominal),1000,1000,1000,1000,1000,,1000,1000,1000,1000,1000
+"OPCIONES para el incremento de 500 cuando la comisión baja de 1.000 a 500 (suscripción OS referida, pago 4+). Informativo: NO decide el fundador.",,,,,,,,,,,
+Opción,Fundador (precio final),Operación disp. (precio final),Reserva (precio final),Fundador (neto+IVA),Operación disp. (neto+IVA),Reserva (neto+IVA),,,,,
+A. +500 al fundador,1500,-271,0,1500,184,0,,,,,
+B. +500 a operación GENIO,1000,229,0,1000,684,0,,,,,
+C. +500 a reserva (reembolsos/contracargos/cloud),1000,-271,500,1000,184,500,,,,,
+D. 250 fundador + 250 operación,1250,-21,0,1250,434,0,,,,,
+E. 500 sin asignar (queda en remanente),1000,229,0,1000,684,0,,,,,
+"Lectura: 'Operación disp.' = remanente (que ya descuenta comisión 500, IVA, cargos y costos variables) - lo asignado a fundador y reserva. En A, C y D los 500 liberados salen de operación; en B y E permanecen en operación/remanente. 'Fundador' = objetivo 1.000 + la parte de los 500 asignada.",,,,,,,,,,,
+Para ventas NO referidas el destino de la parte de comisión (1.000 / 500) no está fijado: la columna 'no referido' muestra el remanente completo sin asignar. Comparar con 'OS referido' para ver el tamaño de esa decisión pendiente.,,,,,,,,,,,
+"CONCILIACIÓN con el contable (OS referido pagos 1-3, precio final 3.000, canal pasarela)",,,,,,,,,,,
+Neto - pasarela neta de IVA - comisión - fundador (sin nube ni soporte),416,,,,,,,,,,
+(-) nube prorrateada original (400 + 2 x 30),-460,,,,,,,,,,
+(-) soporte,-120,,,,,,,,,,

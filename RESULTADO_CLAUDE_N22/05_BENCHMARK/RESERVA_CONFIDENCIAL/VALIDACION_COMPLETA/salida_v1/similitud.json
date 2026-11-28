@@ -1,0 +1,320 @@
+{
+ "pares_totales": 17955,
+ "top20_jaccard": [
+  {
+   "a": "R-011",
+   "b": "R-032",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.519,
+   "ratio": 0.833
+  },
+  {
+   "a": "D-SUS-013",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.474,
+   "ratio": 0.748
+  },
+  {
+   "a": "R-032",
+   "b": "R-039",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.469,
+   "ratio": 0.765
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.452,
+   "ratio": 0.765
+  },
+  {
+   "a": "D-SUS-010",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.447,
+   "ratio": 0.762
+  },
+  {
+   "a": "D-SUS-008",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.447,
+   "ratio": 0.749
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-004",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.434,
+   "ratio": 0.815
+  },
+  {
+   "a": "D-SUS-021",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.429,
+   "ratio": 0.74
+  },
+  {
+   "a": "D-SUS-010",
+   "b": "D-SUS-011",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.427,
+   "ratio": 0.767
+  },
+  {
+   "a": "D-SUS-011",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.427,
+   "ratio": 0.764
+  },
+  {
+   "a": "D-SUS-003",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.426,
+   "ratio": 0.807
+  },
+  {
+   "a": "D-SUS-012",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.426,
+   "ratio": 0.75
+  },
+  {
+   "a": "R-023",
+   "b": "R-032",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.425,
+   "ratio": 0.762
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-009",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.421,
+   "ratio": 0.773
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-021",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.419,
+   "ratio": 0.752
+  },
+  {
+   "a": "D-SUS-007",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.417,
+   "ratio": 0.697
+  },
+  {
+   "a": "D-SUS-004",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.416,
+   "ratio": 0.774
+  },
+  {
+   "a": "D-SUS-009",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.416,
+   "ratio": 0.739
+  },
+  {
+   "a": "R-010",
+   "b": "R-032",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.414,
+   "ratio": 0.713
+  },
+  {
+   "a": "D-SUS-003",
+   "b": "D-SUS-010",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.413,
+   "ratio": 0.721
+  }
+ ],
+ "top20_ratio": [
+  {
+   "a": "R-011",
+   "b": "R-032",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.519,
+   "ratio": 0.833
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-004",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.434,
+   "ratio": 0.815
+  },
+  {
+   "a": "D-SUS-003",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.426,
+   "ratio": 0.807
+  },
+  {
+   "a": "D-SUS-004",
+   "b": "D-SUS-006",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.355,
+   "ratio": 0.777
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-003",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.391,
+   "ratio": 0.777
+  },
+  {
+   "a": "D-SUS-004",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.416,
+   "ratio": 0.774
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-009",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.421,
+   "ratio": 0.773
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-008",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.408,
+   "ratio": 0.771
+  },
+  {
+   "a": "D-SUS-008",
+   "b": "D-SUS-010",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.404,
+   "ratio": 0.771
+  },
+  {
+   "a": "D-SUS-004",
+   "b": "D-SUS-011",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.367,
+   "ratio": 0.768
+  },
+  {
+   "a": "D-SUS-010",
+   "b": "D-SUS-011",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.427,
+   "ratio": 0.767
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.452,
+   "ratio": 0.765
+  },
+  {
+   "a": "R-032",
+   "b": "R-039",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.469,
+   "ratio": 0.765
+  },
+  {
+   "a": "D-SUS-011",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.427,
+   "ratio": 0.764
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-010",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.408,
+   "ratio": 0.763
+  },
+  {
+   "a": "R-023",
+   "b": "R-032",
+   "conjuntos": "reserva-reserva",
+   "jaccard": 0.425,
+   "ratio": 0.762
+  },
+  {
+   "a": "D-SUS-010",
+   "b": "D-SUS-022",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.447,
+   "ratio": 0.762
+  },
+  {
+   "a": "D-SUS-004",
+   "b": "D-SUS-021",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.377,
+   "ratio": 0.761
+  },
+  {
+   "a": "D-SUS-001",
+   "b": "D-SUS-011",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.381,
+   "ratio": 0.758
+  },
+  {
+   "a": "D-SUS-003",
+   "b": "D-SUS-012",
+   "conjuntos": "desarrollo-desarrollo",
+   "jaccard": 0.385,
+   "ratio": 0.753
+  }
+ ],
+ "dev_reserva_umbral": [
+  {
+   "a": "D-AMB-001",
+   "b": "R-031",
+   "jaccard": 0.207,
+   "ratio": 0.663,
+   "marca_jaccard": false,
+   "marca_ratio": true
+  },
+  {
+   "a": "D-SEG-006",
+   "b": "R-037",
+   "jaccard": 0.167,
+   "ratio": 0.603,
+   "marca_jaccard": false,
+   "marca_ratio": true
+  }
+ ],
+ "umbral": {
+  "jaccard": 0.35,
+  "ratio": 0.6
+ },
+ "max_jaccard_dev_reserva": [
+  0.207,
+  "D-AMB-001",
+  "R-031"
+ ],
+ "max_ratio_dev_reserva": [
+  0.663,
+  "D-AMB-001",
+  "R-031"
+ ],
+ "n_pares_mismo_conjunto_sobre_umbral": 165
+}

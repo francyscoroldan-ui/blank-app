@@ -1,0 +1,20 @@
+Equipo D	terminado 2026-11-28T16:36:10Z	autodeclarado: claude-sonnet-5-5
+Examinador E1	terminado 2026-11-28T16:37:07Z	autodeclarado: claude-sonnet-5-5
+Examinador E3	terminado 2026-11-28T16:37:53Z	autodeclarado: claude-sonnet-5-5
+Equipo D (2a pasada)	terminado 2026-11-28T16:39:14Z	autodeclarado: claude-sonnet-5-5
+Examinador E4	terminado 2026-11-28T16:42:22Z	autodeclarado: claude-sonnet-5-5
+Equipo B	terminado 2026-11-28T16:42:42Z	autodeclarado: claude-sonnet-5-5
+Equipo C	terminado 2026-11-28T16:46:10Z	autodeclarado: claude-sonnet-5-5
+Examinador E2	terminado 2026-11-28T16:46:25Z	autodeclarado: claude-sonnet-5-5
+Equipo A	terminado 2026-11-28T16:48:16Z	autodeclarado: claude-sonnet-5-5
+Validador VAL	terminado 2026-11-28T16:52:03Z	autodeclarado: claude-haiku-5-5
+Auditor AUD	terminado 2026-11-28T17:04:23Z	autodeclarado: claude-opus-5-5
+Equipo A v1.1	terminado 2026-11-28T21:22:28Z	(misma instancia)
+Equipo D v1.1	terminado 2026-11-28T21:22:28Z	(misma instancia)
+Examinador E1 v1.1	terminado 2026-11-28T21:22:28Z	(misma instancia)
+Examinador E3 v1.1	terminado 2026-11-28T21:22:28Z	(misma instancia)
+Examinador E2 v1.1	terminado 2026-11-28T21:23:10Z	(misma instancia)
+Equipo B v1.1	terminado 2026-11-28T21:23:31Z	(misma instancia)
+Examinador E4 v1.1	terminado 2026-11-28T21:25:22Z	(misma instancia)
+Equipo C v1.1	terminado 2026-11-28T21:27:26Z	(misma instancia)
+Director	ensamblaje final 2026-11-28T21:29:28Z	claude-opus-5-5 (get_session)

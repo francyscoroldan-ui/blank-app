@@ -1,0 +1,34 @@
+## Base: IVA de pasarela recuperable, nube sin IVA efectivo
+  Precio bruto                                               3000
+  - IVA debito (19%)                                         -479
+  = Neto                                                     2521
+  - Pasarela (3,5% del bruto, NETO de IVA)                   -105
+  - Comision afiliado (mes 1-3)                             -1000
+  - Nube/API                                                 -460
+  - Soporte                                                  -120
+  = Resultado antes de fundador                               836
+  - Fundador                                                -1000
+  = Operacion tras fundador                                  -164
+## IVA de pasarela NO recuperable
+  Precio bruto                                               3000
+  - IVA debito (19%)                                         -479
+  = Neto                                                     2521
+  - Pasarela (3,5% + IVA no recuperable)                     -125
+  - Comision afiliado (mes 1-3)                             -1000
+  - Nube/API                                                 -460
+  - Soporte                                                  -120
+  = Resultado antes de fundador                               816
+  - Fundador                                                -1000
+  = Operacion tras fundador                                  -184
+## Nube con IVA sin credito (IVA 19% sobre 460 neto)
+  Precio bruto                                               3000
+  - IVA debito (19%)                                         -479
+  = Neto                                                     2521
+  - Pasarela (3,5% del bruto, NETO de IVA)                   -105
+  - Comision afiliado (mes 1-3)                             -1000
+  - Nube/API                                                 -547
+  - Soporte                                                  -120
+  = Resultado antes de fundador                               749
+  - Fundador                                                -1000
+  = Operacion tras fundador                                  -251
+IVA nube si 400 neto (referencia del director -76): 76

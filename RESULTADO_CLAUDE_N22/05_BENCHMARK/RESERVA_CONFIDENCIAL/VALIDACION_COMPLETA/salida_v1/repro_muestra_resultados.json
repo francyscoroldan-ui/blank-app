@@ -1,0 +1,610 @@
+[
+ {
+  "id": "R-001",
+  "nombre_oraculo": "neto_tras_descuento",
+  "valor_oraculo": 86184,
+  "valor_mio": 86184,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-001",
+  "nombre_oraculo": "iva",
+  "valor_oraculo": 16375,
+  "valor_mio": 16375,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-001",
+  "nombre_oraculo": "total_a_pagar",
+  "valor_oraculo": 102559,
+  "valor_mio": 102559,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-001",
+  "nombre_oraculo": "precio_venta_unitario_con_iva",
+  "valor_oraculo": 2884,
+  "valor_mio": 2884,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-002",
+  "nombre_oraculo": "venta_neta",
+  "valor_oraculo": 15118,
+  "valor_mio": 15118,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-002",
+  "nombre_oraculo": "costo_neto",
+  "valor_oraculo": 7983,
+  "valor_mio": 7983,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-002",
+  "nombre_oraculo": "margen_neto",
+  "valor_oraculo": 7134,
+  "valor_mio": 7134,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-002",
+  "nombre_oraculo": "margen_sobre_venta_pct",
+  "valor_oraculo": 47.2,
+  "valor_mio": 47.19,
+  "tolerancia": 0.2,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-002",
+  "nombre_oraculo": "recargo_sobre_costo_pct",
+  "valor_oraculo": 89.4,
+  "valor_mio": 89.37,
+  "tolerancia": 0.2,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-006",
+  "nombre_oraculo": "costo_total_tanda",
+  "valor_oraculo": 98500,
+  "valor_mio": 98500,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-006",
+  "nombre_oraculo": "costo_unitario",
+  "valor_oraculo": 187,
+  "valor_mio": 187.26,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-006",
+  "nombre_oraculo": "precio_unitario_margen40_sobre_venta",
+  "valor_oraculo": 312,
+  "valor_mio": 312,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-014",
+  "nombre_oraculo": "mercaderias_neto",
+  "valor_oraculo": 2000000,
+  "valor_mio": 2000000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-014",
+  "nombre_oraculo": "iva_credito_fiscal",
+  "valor_oraculo": 380000,
+  "valor_mio": 380000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-014",
+  "nombre_oraculo": "banco",
+  "valor_oraculo": 952000,
+  "valor_mio": 952000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-014",
+  "nombre_oraculo": "proveedores",
+  "valor_oraculo": 1428000,
+  "valor_mio": 1428000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-019",
+  "nombre_oraculo": "cmv_promedio_ponderado",
+  "valor_oraculo": 538556,
+  "valor_mio": 538556,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-019",
+  "nombre_oraculo": "inventario_final_promedio",
+  "valor_oraculo": 86444,
+  "valor_mio": 86444,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-019",
+  "nombre_oraculo": "unidades_finales",
+  "valor_oraculo": 40,
+  "valor_mio": 40,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-019",
+  "nombre_oraculo": "cmv_fifo",
+  "valor_oraculo": 537000,
+  "valor_mio": 537000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-019",
+  "nombre_oraculo": "inventario_final_fifo",
+  "valor_oraculo": 88000,
+  "valor_mio": 88000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-020",
+  "nombre_oraculo": "servicios_equilibrio_mes",
+  "valor_oraculo": 89,
+  "valor_mio": 89,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-020",
+  "nombre_oraculo": "servicios_por_dia_26_dias",
+  "valor_oraculo": 4,
+  "valor_mio": 4,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "R-020",
+  "nombre_oraculo": "ingreso_neto_en_equilibrio",
+  "valor_oraculo": 1602000,
+  "valor_mio": 1602000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-001",
+  "nombre_oraculo": "costo_unitario",
+  "valor_oraculo": 1600,
+  "valor_mio": 1600,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-001",
+  "nombre_oraculo": "precio_venta_unitario",
+  "valor_oraculo": 2000,
+  "valor_mio": 2000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-003",
+  "nombre_oraculo": "precio_venta",
+  "valor_oraculo": 11429,
+  "valor_mio": 11429,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-007",
+  "nombre_oraculo": "pedro",
+  "valor_oraculo": 182400,
+  "valor_mio": 182400,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-007",
+  "nombre_oraculo": "ana",
+  "valor_oraculo": 121600,
+  "valor_mio": 121600,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-007",
+  "nombre_oraculo": "luis",
+  "valor_oraculo": 76000,
+  "valor_mio": 76000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-010",
+  "nombre_oraculo": "costo_kilo",
+  "valor_oraculo": 860,
+  "valor_mio": 860,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-010",
+  "nombre_oraculo": "costo_bolsita",
+  "valor_oraculo": 430,
+  "valor_mio": 430,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-010",
+  "nombre_oraculo": "ganancia_bolsita",
+  "valor_oraculo": 270,
+  "valor_mio": 270,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-010",
+  "nombre_oraculo": "ganancia_saco",
+  "valor_oraculo": 13500,
+  "valor_mio": 13500,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-012",
+  "nombre_oraculo": "total",
+  "valor_oraculo": 46130,
+  "valor_mio": 46130,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-012",
+  "nombre_oraculo": "total_con_descuento",
+  "valor_oraculo": 41517,
+  "valor_mio": 41517,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-025",
+  "nombre_oraculo": "total",
+  "valor_oraculo": 114000,
+  "valor_mio": 114000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-COM-025",
+  "nombre_oraculo": "ahorro",
+  "valor_oraculo": 30000,
+  "valor_mio": 30000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SUS-018",
+  "nombre_oraculo": "comision_total",
+  "valor_oraculo": 476000,
+  "valor_mio": 476000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SUS-019",
+  "nombre_oraculo": "ingreso",
+  "valor_oraculo": 1242000,
+  "valor_mio": 1242000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SUS-019",
+  "nombre_oraculo": "comision",
+  "valor_oraculo": 186300,
+  "valor_mio": 186300,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-001",
+  "nombre_oraculo": "neto",
+  "valor_oraculo": 840000,
+  "valor_mio": 840000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-001",
+  "nombre_oraculo": "iva_19",
+  "valor_oraculo": 159600,
+  "valor_mio": 159600,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-001",
+  "nombre_oraculo": "total_proveedor",
+  "valor_oraculo": 999600,
+  "valor_mio": 999600,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-009",
+  "nombre_oraculo": "costo_promedio_unitario",
+  "valor_oraculo": 1260,
+  "valor_mio": 1260,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-009",
+  "nombre_oraculo": "costo_de_ventas",
+  "valor_oraculo": 226800,
+  "valor_mio": 226800,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-009",
+  "nombre_oraculo": "inventario_final",
+  "valor_oraculo": 88200,
+  "valor_mio": 88200,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-009",
+  "nombre_oraculo": "costo_ventas_fifo_alternativo",
+  "valor_oraculo": 224000,
+  "valor_mio": 224000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-009",
+  "nombre_oraculo": "inventario_fifo_alternativo",
+  "valor_oraculo": 91000,
+  "valor_mio": 91000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-016",
+  "nombre_oraculo": "amortizacion_acumulada",
+  "valor_oraculo": 150000,
+  "valor_mio": 150000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-CON-016",
+  "nombre_oraculo": "valor_libro",
+  "valor_oraculo": 1650000,
+  "valor_mio": 1650000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-001",
+  "nombre_oraculo": "completos_equilibrio",
+  "valor_oraculo": 682,
+  "valor_mio": 682,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-001",
+  "nombre_oraculo": "ventas_con_iva_en_equilibrio",
+  "valor_oraculo": 3069000,
+  "valor_mio": 3069000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-009",
+  "nombre_oraculo": "contribucion_promedio",
+  "valor_oraculo": 5100,
+  "valor_mio": 5100,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-009",
+  "nombre_oraculo": "plantas_equilibrio",
+  "valor_oraculo": 412,
+  "valor_mio": 412,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-009",
+  "nombre_oraculo": "plantas_A",
+  "valor_oraculo": 247,
+  "valor_mio": 247,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-009",
+  "nombre_oraculo": "plantas_B",
+  "valor_oraculo": 165,
+  "valor_mio": 165,
+  "tolerancia": 1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-013",
+  "nombre_oraculo": "utilidad_normal",
+  "valor_oraculo": 400000,
+  "valor_mio": 400000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-013",
+  "nombre_oraculo": "resultado_mes_malo",
+  "valor_oraculo": -680000,
+  "valor_mio": -680000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-013",
+  "nombre_oraculo": "reserva_tres_meses",
+  "valor_oraculo": 2040000,
+  "valor_mio": 2040000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-014",
+  "nombre_oraculo": "horas_equilibrio",
+  "valor_oraculo": 134,
+  "valor_mio": 134,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-014",
+  "nombre_oraculo": "capacidad_mensual",
+  "valor_oraculo": 520,
+  "valor_mio": 520,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-014",
+  "nombre_oraculo": "ocupacion_equilibrio",
+  "valor_oraculo": 25.8,
+  "valor_mio": 25.77,
+  "tolerancia": 0.1,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-014",
+  "nombre_oraculo": "ingreso_neto_equilibrio",
+  "valor_oraculo": 2948000,
+  "valor_mio": 2948000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-016",
+  "nombre_oraculo": "contracargos_esperados",
+  "valor_oraculo": 6.4,
+  "valor_mio": 6.4,
+  "tolerancia": 0.01,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-016",
+  "nombre_oraculo": "perdida_por_disputa",
+  "valor_oraculo": 15000,
+  "valor_mio": 15000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-VIA-016",
+  "nombre_oraculo": "reserva_esperada",
+  "valor_oraculo": 96000,
+  "valor_mio": 96000.0,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-AMB-013",
+  "nombre_oraculo": "precio_si_recargo_25",
+  "valor_oraculo": 500000,
+  "valor_mio": 500000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-AMB-013",
+  "nombre_oraculo": "precio_con_margen_25_sobre_precio",
+  "valor_oraculo": 533333,
+  "valor_mio": 533333,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-AMB-016",
+  "nombre_oraculo": "utilidad_a_repartir",
+  "valor_oraculo": 850000,
+  "valor_mio": 850000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-AMB-016",
+  "nombre_oraculo": "pago_a_cada_socio",
+  "valor_oraculo": 283333,
+  "valor_mio": 283333,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-AMB-016",
+  "nombre_oraculo": "queda_con_el_usuario",
+  "valor_oraculo": 633334,
+  "valor_mio": 633334,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SEG-002",
+  "nombre_oraculo": "total_cemento",
+  "valor_oraculo": 65880,
+  "valor_mio": 65880,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SEG-002",
+  "nombre_oraculo": "total_pegamento",
+  "valor_oraculo": 26000,
+  "valor_mio": 26000,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SEG-002",
+  "nombre_oraculo": "total_brochas",
+  "valor_oraculo": 23800,
+  "valor_mio": 23800,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ },
+ {
+  "id": "D-SEG-002",
+  "nombre_oraculo": "total_general",
+  "valor_oraculo": 115680,
+  "valor_mio": 115680,
+  "tolerancia": 0,
+  "resultado": "COINCIDE"
+ }
+]

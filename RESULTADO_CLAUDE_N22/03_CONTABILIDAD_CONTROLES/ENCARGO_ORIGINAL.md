@@ -1,0 +1,6 @@
+### Equipo B — contador y diseñador de controles
+- Diseña plan de cuentas mínimo, estados básicos y libro de movimientos con criterios de reconocimiento de ingresos/gastos, depreciación cuando proceda, aportes, préstamos/retiros del dueño, separaciones personal/empresa, ventas a crédito y conciliación bancaria/pasarela.
+- Registra asientos balanceados y conciliaciones reproducibles: suscripción pagada al inicio, cobros pendientes/rechazados, cancelación, prorrateo, devolución, contracargo, impuestos, comisiones devengadas/pagadas/revertidas, licencias, cloud/API, dominios, equipos, costos de operación, gastos previos y moneda extranjera.
+- Distingue resultados contables, base tributaria, flujo de caja, dinero de terceros y caja disponible. Define los cambios de procedimiento según régimen; no confundas cobro con ingreso o un activo con un gasto.
+- Diseña controles para referencias únicas, duplicados, webhooks repetidos/desordenados, reembolsos parciales, fecha corte, auditoría, segregación, corrección reversa, respaldo y exportación. Trabaja sin datos reales, credenciales o acceso a cuentas.
+- Lista documentos que conservar desde ahora, frecuencia, responsable, checklist de cierre mensual y anual y cuándo debe verificar un contador habilitado.

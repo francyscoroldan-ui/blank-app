@@ -1,0 +1,29 @@
+CASO 1: suscripcion pagada 6 meses sin incidentes
+ comision total = 4500 CLP (3x1000 + 3x500)
+CASO 2: contracargo del mes 2 (se revierte 1000); el contador NO se reasigna: mes 3 sigue pagando 1000, mes 4 500
+ comision neta = 2500
+CASO 3: pausa 2 meses y reactivacion: el contador no avanza durante la pausa; mes pagado siguiente = n+1
+CASO 4: Personal 1000 + suscripcion misma persona: dos comisiones independientes = 2000
+CASO 5: ejemplo de cohorte 2000 referidos (NO asumir): si 100% pagara 12 meses = 15000000 CLP; con retencion mensual r:
+  retencion mensual 0.9: 9,885,705 CLP en 12 meses
+  retencion mensual 0.8: 7,096,403 CLP en 12 meses
+  retencion mensual 0.6: 4,454,558 CLP en 12 meses
+PRUEBA GRATUITA: costo = usuarios*dias_prueba_efectivos*costo_dia  (costo_dia NO VERIFICADO; valores ilustrativos)
+  usuarios=   500 dias/sem=2 semanas=1 costo_dia=   50 ->       50,000 CLP (max si todos usan todo)
+  usuarios=   500 dias/sem=2 semanas=1 costo_dia=  200 ->      200,000 CLP (max si todos usan todo)
+  usuarios=   500 dias/sem=2 semanas=1 costo_dia= 1000 ->    1,000,000 CLP (max si todos usan todo)
+  usuarios=   500 dias/sem=2 semanas=4 costo_dia=   50 ->      200,000 CLP (max si todos usan todo)
+  usuarios=   500 dias/sem=2 semanas=4 costo_dia=  200 ->      800,000 CLP (max si todos usan todo)
+  usuarios=   500 dias/sem=2 semanas=4 costo_dia= 1000 ->    4,000,000 CLP (max si todos usan todo)
+  usuarios=  2000 dias/sem=2 semanas=1 costo_dia=   50 ->      200,000 CLP (max si todos usan todo)
+  usuarios=  2000 dias/sem=2 semanas=1 costo_dia=  200 ->      800,000 CLP (max si todos usan todo)
+  usuarios=  2000 dias/sem=2 semanas=1 costo_dia= 1000 ->    4,000,000 CLP (max si todos usan todo)
+  usuarios=  2000 dias/sem=2 semanas=4 costo_dia=   50 ->      800,000 CLP (max si todos usan todo)
+  usuarios=  2000 dias/sem=2 semanas=4 costo_dia=  200 ->    3,200,000 CLP (max si todos usan todo)
+  usuarios=  2000 dias/sem=2 semanas=4 costo_dia= 1000 ->   16,000,000 CLP (max si todos usan todo)
+  usuarios= 10000 dias/sem=2 semanas=1 costo_dia=   50 ->    1,000,000 CLP (max si todos usan todo)
+  usuarios= 10000 dias/sem=2 semanas=1 costo_dia=  200 ->    4,000,000 CLP (max si todos usan todo)
+  usuarios= 10000 dias/sem=2 semanas=1 costo_dia= 1000 ->   20,000,000 CLP (max si todos usan todo)
+  usuarios= 10000 dias/sem=2 semanas=4 costo_dia=   50 ->    4,000,000 CLP (max si todos usan todo)
+  usuarios= 10000 dias/sem=2 semanas=4 costo_dia=  200 ->   16,000,000 CLP (max si todos usan todo)
+  usuarios= 10000 dias/sem=2 semanas=4 costo_dia= 1000 ->   80,000,000 CLP (max si todos usan todo)

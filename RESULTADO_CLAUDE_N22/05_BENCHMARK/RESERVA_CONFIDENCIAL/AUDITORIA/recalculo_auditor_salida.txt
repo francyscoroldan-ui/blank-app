@@ -1,0 +1,51 @@
+1a neto 3.000 IVA incluido                                               2521 OK 
+1b IVA en 3.000 IVA incluido                                              479 OK 
+1c precio final si 3.000 es neto                                         3570 OK 
+2a pasarela 3,5% sobre 3.000 (neto de IVA)                                105 OK 
+2b IVA de la comision de pasarela (B: credito)                             20 OK 
+2c B: neto - pasarela - comision 1.000                                   1416 OK 
+2d B: tras 1.000 al fundador (antes de nube)                              416 OK 
+2e B: idem con comision 500 (mes 4+)                                      916 OK 
+2f C: remanente fundador+operacion (nube 460, soporte 120)                836 OK 
+2g C: operacion tras 1.000 al fundador                                   -164 OK 
+2h conciliacion: 416 - 460 - 120 (B menos costos de C)                   -164 OK = C 2g
+2i C: remanente pago 4+ (comision 500)                                   1336 OK 
+2j C: remanente no referido                                              1836 OK 
+2k C si IVA de pasarela NO es credito (sin inicio)                        816  SUPUESTO auditor
+2l C si nube extranjera recarga IVA no recuperable (400*19%)              760  regimen simplificado art. 35 A (A 5.3)
+2m C con ambos efectos                                                    740  
+2n Google: cuota 15% sobre 3.000 (base supuesta: precio final)            450 OK 
+2o Google: remanente tras IVA 479, cuota, comision, nube, soporte            491  SUPUESTO auditor
+2p idem si Google recarga 19% IVA sobre la cuota (no registrado)            405  
+3 retencion 2026 sobre 1.000 / 500                                   153 / 76  
+3 retencion 2027 sobre 1.000 / 500                                   160 / 80  
+3 retencion 2028 sobre 1.000 / 500                                   170 / 85  
+3b B: pago afiliado 4.000 el 2027-01-15, retencion usada                  400 OK B: 10% hipotetico
+3c idem con 16% (boleta emitida en 2027)                                  640  A/D: tasa verificada SII
+3d idem con 15,25% (boleta emitida en 2026)                               610  
+4a D caso 5: 2.000 x 12 meses sin bajas                              15000000 OK 
+4b D caso 5: retencion 0,9 (esperanza, sin redondear pagadores)        9885705 OK 
+4c D caso 5: variante con pagadores enteros por mes                   9886000  dif. +295 solo por redondeo de personas
+4d C: comision esperada por referido L=12, superv. 0,9                   4943 OK 
+4e C: Influencer S1 tramo 1 = 1.528 x 0,95 x (1+0,9+0,81) x 1.000        3933836 OK 
+4f D caso 1: 6 meses = 3x1.000+3x500                                     4500 OK 
+4g D caso 2: contracargo mes 2, contador no se reasigna (4 meses)           2500 OK 
+5 A N=50: base / IDPC 12,5% / IDPC 25,5% / PPM 0,125%          1032600 / 129075 / 263313 / 1891  
+5 A N=500: base / IDPC 12,5% / IDPC 25,5% / PPM 0,125%         10326000 / 1290750 / 2633130 / 18908  
+5 A N=1000: base / IDPC 12,5% / IDPC 25,5% / PPM 0,125%        20652000 / 2581500 / 5266260 / 37815  
+5 A N=2000: base / IDPC 12,5% / IDPC 25,5% / PPM 0,125%        41304000 / 5163000 / 10532520 / 75630  
+5b A: IVA debito anual N=1.000                                        5748000 OK 
+5c 75.000 UF en CLP (UF 28-11-2026)                                3106958250 OK 
+5d 5 UTM nov-2026 (72.440)                                             362200 OK 
+6a R-028 art. 97 N11 literal 10%+3x2% sobre 380.000                     60800 OK 
+6b R-028 alternativa 14%                                                53200 OK 
+6c R-028 tope 30%                                                      114000 OK 
+6d D-TRI-003 retencion 2026 sobre 800.000                              122000 OK 
+6e D-TRI-003 retencion 2027 sobre 800.000                              128000 OK 
+6f D-TRI-012 UTA nov-2026 = 12 x 72.440                                869280 OK 
+6g R-021 margen antes de fijos (2.400 gratuitos)                      1034247 OK 
+6h R-021 maximo gratuitos                                               13286 OK 
+6i R-012 costo pasarela no recuperable 3,19%+IVA sobre 3.000              114 OK 
+6j R-018 caja total contracargo                                         -6075 OK 
+6k D-AMB-015 (alternativa verificada) retencion 15,25% sobre 500.000          76250  liquido 423.750
+6l R-026 DL 825 art. 58: facturas marzo-2022 conservar hasta          2028-03  6 anios (verificado)

@@ -1,0 +1,68 @@
+== 1. Desglose precio 3.000 ==
+A) 3.000 IVA incluido: neto 2521, IVA 479
+B) 3.000 neto: IVA 570, precio final 3570
+
+== 2. Descuento (SUPUESTO 20%) y devolucion ==
+Precio final con 20% dto antes de facturar: 2400 -> neto 2017, IVA 383
+Descuento posterior a la facturacion (NC por 600): debito original 479; NC rebaja IVA 96
+Devolucion total dentro de 6 meses: NC por 3000 rebaja debito 479 y deja neto 0
+
+== 3. Comision del vendedor (1.000 y 500) ==
+Comision 1000 a persona natural con boleta de honorarios 2026: retencion 153, pago liquido 847, costo bruto GENIO 1000
+  (2027 al 16%: retencion 160)
+Comision 1000 si vendedor es empresa afecta y el monto INCLUYE IVA: neto 840, IVA 160, credito fiscal GENIO 160
+Comision 1000 si el monto es NETO: IVA 190, total factura 1190, credito 190
+Comision 500 a persona natural con boleta de honorarios 2026: retencion 76, pago liquido 424, costo bruto GENIO 500
+  (2027 al 16%: retencion 80)
+Comision 500 si vendedor es empresa afecta y el monto INCLUYE IVA: neto 420, IVA 80, credito fiscal GENIO 80
+Comision 500 si el monto es NETO: IVA 95, total factura 595, credito 95
+
+== 4. Prueba de la distribucion 1.000/1.000/1.000 sobre un precio de 3.000 ==
+Precio 3.000 IVA incluido: IVA 479; neto disponible 2521; destinos pedidos 3.000 -> brecha 479 antes de costos de pago/cloud/impuesto a la renta
+Precio 3.000 neto (final 3570): neto 3000; destinos 3.000 -> brecha 0 antes de costos de pago/cloud/renta; el cliente paga 3570
+
+== 5. Canal tienda movil (SUPUESTO fee 15% sobre el precio final; base del fee NO VERIFICADA) ==
+Fee 15% de 3000 = 450; liquidacion bruta a GENIO 2550 (IVA de la venta 479 segun quien lo recaude: NO VERIFICADO para Apple; Google: desarrollador en Chile 'responsable de determinar, cobrar y remesar' segun su ayuda)
+
+== 6. Gasto cloud/API extranjero (SUPUESTO USD 10 y TC 950, ilustrativo) ==
+Monto 9500 CLP; IVA autoliquidado via factura de compra 1805; debito 1805 y credito 1805 el mismo periodo si el gasto se vincula 100% a operaciones gravadas
+Tipo de cambio a usar: NO VERIFICADO (oficio SII 1794/2017 cita Circ. 12/1991: TC a la emision del documento; hay FAQ con otro criterio)
+
+== 7. Umbrales en CLP (UF 28-nov-2026 = 41.426,11; la ley usa UF al ultimo dia del ejercicio) ==
+   1000 UF = 41.426.110 CLP
+  50000 UF = 2.071.305.500 CLP
+  75000 UF = 3.106.958.250 CLP
+  85000 UF = 3.521.219.350 CLP
+ 100000 UF = 4.142.611.000 CLP
+5 UTM (nov-2026) = 362.200 CLP
+
+== 8. Global Complementario: tabla AT2026 (SII, VERIFICADA) y tabla derivada AT2027 (NO VERIFICADA oficialmente) ==
+Chequeo tabla AT2026 (limite superior tramo 2, rebaja tramo 2): 25035120 450632 (SII: 25.035.120 / 450.632,16 -> rebaja se contrasta decimal)
+Rebajas AT2026 derivadas: [0, 450632, 1452037, 3746923, 9296375, 14854171, 19460633, 32395445]
+Exento AT2027 derivado (13,5 UTA dic-2026): 11793924
+
+== 9. Escenario anual ilustrativo, ano comercial 2027, suscripcion 3.000 IVA incl., N pagadores constantes 12 meses ==
+Parametros SUPUESTO ilustrativos: comision vendedor prom/mes/pagador=CV, cloud neto/mes/pagador=CC, fee de cobro=0 (NO VERIFICADO; parametrizar). Gastos pagados el mismo periodo.
+
+-- CV=0, CC=0 --
+{'N': '0', 'ingresos_netos': '0', 'gastos': '0', 'base': '0', 'IDPC': '0', 'PPM_total_ano': '0', 'IVA_debito': '0', 'IVA_credito_cloud': '0', 'IVA_neto_ano': '0', 'IGC_bruto_dueno_retira_todo': '0', 'IGC_tras_credito': '0'}
+{'N': '50', 'ingresos_netos': '1.512.600', 'gastos': '0', 'base': '1.512.600', 'IDPC': '189.075', 'PPM_total_ano': '1.891', 'IVA_debito': '287.400', 'IVA_credito_cloud': '0', 'IVA_neto_ano': '287.400', 'IGC_bruto_dueno_retira_todo': '0', 'IGC_tras_credito': '0'}
+{'N': '500', 'ingresos_netos': '15.126.000', 'gastos': '0', 'base': '15.126.000', 'IDPC': '1.890.750', 'PPM_total_ano': '18.908', 'IVA_debito': '2.874.000', 'IVA_credito_cloud': '0', 'IVA_neto_ano': '2.874.000', 'IGC_bruto_dueno_retira_todo': '133.283', 'IGC_tras_credito': '0'}
+{'N': '1.000', 'ingresos_netos': '30.252.000', 'gastos': '0', 'base': '30.252.000', 'IDPC': '3.781.500', 'PPM_total_ano': '37.815', 'IVA_debito': '5.748.000', 'IVA_credito_cloud': '0', 'IVA_neto_ano': '5.748.000', 'IGC_bruto_dueno_retira_todo': '900.054', 'IGC_tras_credito': '0'}
+{'N': '2.000', 'ingresos_netos': '60.504.000', 'gastos': '0', 'base': '60.504.000', 'IDPC': '7.563.000', 'PPM_total_ano': '75.630', 'IVA_debito': '11.496.000', 'IVA_credito_cloud': '0', 'IVA_neto_ano': '11.496.000', 'IGC_bruto_dueno_retira_todo': '4.245.468', 'IGC_tras_credito': '0'}
+
+-- CV=500, CC=300 --
+{'N': '0', 'ingresos_netos': '0', 'gastos': '0', 'base': '0', 'IDPC': '0', 'PPM_total_ano': '0', 'IVA_debito': '0', 'IVA_credito_cloud': '0', 'IVA_neto_ano': '0', 'IGC_bruto_dueno_retira_todo': '0', 'IGC_tras_credito': '0'}
+{'N': '50', 'ingresos_netos': '1.512.600', 'gastos': '480.000', 'base': '1.032.600', 'IDPC': '129.075', 'PPM_total_ano': '1.891', 'IVA_debito': '287.400', 'IVA_credito_cloud': '34.200', 'IVA_neto_ano': '253.200', 'IGC_bruto_dueno_retira_todo': '0', 'IGC_tras_credito': '0'}
+{'N': '500', 'ingresos_netos': '15.126.000', 'gastos': '4.800.000', 'base': '10.326.000', 'IDPC': '1.290.750', 'PPM_total_ano': '18.908', 'IVA_debito': '2.874.000', 'IVA_credito_cloud': '342.000', 'IVA_neto_ano': '2.532.000', 'IGC_bruto_dueno_retira_todo': '0', 'IGC_tras_credito': '0'}
+{'N': '1.000', 'ingresos_netos': '30.252.000', 'gastos': '9.600.000', 'base': '20.652.000', 'IDPC': '2.581.500', 'PPM_total_ano': '37.815', 'IVA_debito': '5.748.000', 'IVA_credito_cloud': '684.000', 'IVA_neto_ano': '5.064.000', 'IGC_bruto_dueno_retira_todo': '354.323', 'IGC_tras_credito': '0'}
+{'N': '2.000', 'ingresos_netos': '60.504.000', 'gastos': '19.200.000', 'base': '41.304.000', 'IDPC': '5.163.000', 'PPM_total_ano': '75.630', 'IVA_debito': '11.496.000', 'IVA_credito_cloud': '1.368.000', 'IVA_neto_ano': '10.128.000', 'IGC_bruto_dueno_retira_todo': '1.784.214', 'IGC_tras_credito': '0'}
+
+Nota: IDPC 12,5% (Pro Pyme 2027, Ley 21.755 art. 25, condicionado a cotizacion) y PPM 0,125% (inicio actividades) VERIFICADOS en circ. SII 53/2025; regimen general 2027: 25,5% (Ley 21.850 sexto transitorio).
+Comparacion regimen A 2027 (25,5%), mismo base: 
+500 IDPC 2.633.130 PPM ano (1% primer ano) 151.260
+1000 IDPC 5.266.260 PPM ano (1% primer ano) 302.520
+2000 IDPC 10.532.520 PPM ano (1% primer ano) 605.040
+
+== 10. Escenario sin ventas (ano 0) ==
+IVA: F29 'sin movimiento' o con credito acumulado; PPM = 0 (sin ingresos); renta: perdida tributaria del ejercicio (Pro Pyme: gastos pagados; perdida arrastrable como egreso art. 14 D N3 f ii); costo fijo patente/contador/firma = parametros del fundador.

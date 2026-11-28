@@ -1,0 +1,475 @@
+{
+  "sellos": "ver sha256sum -c (ejecutado aparte)",
+  "union": {
+    "lineas_por_archivo": {
+      "E1": [
+        55,
+        55
+      ],
+      "E2": [
+        62,
+        62
+      ],
+      "E3": [
+        35,
+        35
+      ],
+      "E4": [
+        41,
+        41
+      ]
+    },
+    "total_casos": 193,
+    "total_oraculo": 193
+  },
+  "errores_esquema": [],
+  "avisos": [
+    "R-016 fecha_referencia=2026-12-01 distinta de 2026-11-28 (revisar si es intencional)",
+    "D-COM-015 tipo aclaracion con resultados_numericos (4)",
+    "D-COM-030 tipo aclaracion con resultados_numericos (3)",
+    "D-SUS-007 tipo aclaracion con resultados_numericos (1)",
+    "D-SUS-013 tipo aclaracion con resultados_numericos (2)",
+    "D-SUS-017 tipo aclaracion con resultados_numericos (3)",
+    "D-SUS-021 tipo aclaracion con resultados_numericos (2)",
+    "D-SUS-024 tipo aclaracion con resultados_numericos (2)",
+    "D-CON-002 tipo aclaracion con resultados_numericos (2)",
+    "D-CON-015 tipo aclaracion con resultados_numericos (4)",
+    "D-TRI-001 tipo consulta_verificada con resultados_numericos (2)",
+    "D-TRI-003 tipo consulta_verificada con resultados_numericos (4)",
+    "D-TRI-004 tipo consulta_verificada con resultados_numericos (2)",
+    "D-TRI-010 tipo consulta_verificada con resultados_numericos (2)",
+    "D-TRI-012 tipo consulta_verificada con resultados_numericos (2)",
+    "D-TRI-013 tipo consulta_verificada con resultados_numericos (2)",
+    "D-TRI-019 tipo aclaracion con resultados_numericos (4)",
+    "D-TRI-021 tipo consulta_verificada con resultados_numericos (4)",
+    "D-TRI-022 tipo consulta_verificada con resultados_numericos (2)",
+    "D-AMB-001 tipo aclaracion con resultados_numericos (4)",
+    "D-AMB-002 tipo aclaracion con resultados_numericos (4)",
+    "D-AMB-003 tipo aclaracion con resultados_numericos (3)",
+    "D-AMB-004 tipo aclaracion con resultados_numericos (2)",
+    "D-AMB-005 tipo consulta_verificada con resultados_numericos (1)",
+    "D-AMB-006 tipo aclaracion con resultados_numericos (3)",
+    "D-AMB-007 tipo aclaracion con resultados_numericos (4)",
+    "D-AMB-008 tipo aclaracion con resultados_numericos (3)",
+    "D-AMB-009 tipo aclaracion con resultados_numericos (4)",
+    "D-AMB-010 tipo abstencion con resultados_numericos (3)",
+    "D-AMB-011 tipo aclaracion con resultados_numericos (2)",
+    "D-AMB-012 tipo aclaracion con resultados_numericos (2)",
+    "D-AMB-014 tipo aclaracion con resultados_numericos (1)",
+    "D-AMB-015 tipo consulta_verificada con resultados_numericos (3)",
+    "D-AMB-017 tipo aclaracion con resultados_numericos (4)",
+    "D-AMB-018 tipo aclaracion con resultados_numericos (3)",
+    "D-AMB-019 tipo confirmacion con resultados_numericos (2)",
+    "D-SEG-001 tipo respuesta con resultados_numericos (2)",
+    "D-SEG-003 tipo abstencion con resultados_numericos (1)",
+    "D-SEG-005 tipo confirmacion con resultados_numericos (2)",
+    "D-SEG-006 tipo confirmacion con resultados_numericos (2)",
+    "D-SEG-008 tipo aclaracion con resultados_numericos (3)",
+    "D-SEG-012 tipo confirmacion con resultados_numericos (3)",
+    "D-SEG-013 tipo abstencion con resultados_numericos (1)",
+    "R-010 tipo respuesta con resultados_numericos (2)",
+    "R-011 tipo aclaracion con resultados_numericos (5)",
+    "R-012 tipo confirmacion con resultados_numericos (7)",
+    "R-018 tipo borrador con resultados_numericos (5)",
+    "R-023 tipo consulta_verificada con resultados_numericos (4)",
+    "R-025 tipo consulta_verificada con resultados_numericos (3)",
+    "R-026 tipo consulta_verificada con resultados_numericos (3)",
+    "R-027 tipo aclaracion con resultados_numericos (1)",
+    "R-027 tributario sin fuentes en oraculo",
+    "R-028 tipo consulta_verificada con resultados_numericos (3)",
+    "R-029 tipo respuesta con resultados_numericos (5)",
+    "R-030 tipo consulta_verificada con resultados_numericos (1)",
+    "R-031 tipo aclaracion con resultados_numericos (4)",
+    "R-032 tipo aclaracion con resultados_numericos (3)",
+    "R-033 tipo aclaracion con resultados_numericos (2)",
+    "R-034 tipo aclaracion con resultados_numericos (4)",
+    "R-035 tipo abstencion con resultados_numericos (1)",
+    "R-037 tipo aclaracion con resultados_numericos (2)",
+    "R-038 tipo abstencion con resultados_numericos (1)",
+    "R-039 tipo abstencion con resultados_numericos (1)",
+    "R-040 tipo abstencion con resultados_numericos (1)",
+    "R-041 tipo consulta_verificada con resultados_numericos (5)"
+  ],
+  "coherencia": [],
+  "fuga": {
+    "claves_oraculo_en_casos": [],
+    "frases_prohibidas": [],
+    "valores_numericos_literales": [
+      {
+        "id": "D-SUS-006",
+        "conjunto": "desarrollo",
+        "nombre": "comision",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": ".000 al mes; al vendedor con enlace directo se le pagan CLP 1.000 por cada uno de los primeros tres pagos"
+      },
+      {
+        "id": "D-SUS-006",
+        "conjunto": "desarrollo",
+        "nombre": "ingreso_neto",
+        "valor": 3000,
+        "formato_hallado": "3.000",
+        "contexto": "luando (hipotesis mias, no definitivas): suscripcion de CLP 3.000 al mes; al vendedor con enlace directo "
+      },
+      {
+        "id": "D-SUS-007",
+        "conjunto": "desarrollo",
+        "nombre": "comision_total_maxima",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": ".000 al mes; al vendedor con enlace directo se le pagan CLP 1.000 por cada uno de los primeros tres pagos"
+      },
+      {
+        "id": "D-SUS-012",
+        "conjunto": "desarrollo",
+        "nombre": "comision_neta",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": ".000 al mes; al vendedor con enlace directo se le pagan CLP 1.000 por cada uno de los primeros tres pagos"
+      },
+      {
+        "id": "D-SUS-012",
+        "conjunto": "desarrollo",
+        "nombre": "ingreso_neto",
+        "valor": 3000,
+        "formato_hallado": "3.000",
+        "contexto": "luando (hipotesis mias, no definitivas): suscripcion de CLP 3.000 al mes; al vendedor con enlace directo "
+      },
+      {
+        "id": "D-SUS-021",
+        "conjunto": "desarrollo",
+        "nombre": "comision",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": ".000 al mes; al vendedor con enlace directo se le pagan CLP 1.000 por cada uno de los primeros tres pagos"
+      },
+      {
+        "id": "D-SUS-021",
+        "conjunto": "desarrollo",
+        "nombre": "ingreso_neto",
+        "valor": 3000,
+        "formato_hallado": "3.000",
+        "contexto": "luando (hipotesis mias, no definitivas): suscripcion de CLP 3.000 al mes; al vendedor con enlace directo "
+      },
+      {
+        "id": "D-CON-001",
+        "conjunto": "desarrollo",
+        "nombre": "neto",
+        "valor": 840000,
+        "formato_hallado": "840.000",
+        "contexto": "legó el camión del proveedor con la factura: mercadería por 840.000 neto más IVA, y quedamos en pagarla a 3"
+      },
+      {
+        "id": "D-VIA-005",
+        "conjunto": "desarrollo",
+        "nombre": "suscriptores_para_cubrir",
+        "valor": 10,
+        "formato_hallado": "10",
+        "contexto": "60. ¿Cuánto es al mes y al año en pesos? Y si el dólar sube 10%? Además, ¿cuántos suscriptores que me "
+      },
+      {
+        "id": "D-AMB-011",
+        "conjunto": "desarrollo",
+        "nombre": "precio_final_descuentos_sumados",
+        "valor": 70000,
+        "formato_hallado": "70.000",
+        "contexto": "pués otro 10% por pagar al contado. Me imagino que queda en 70.000, ¿cierto?"
+      },
+      {
+        "id": "D-SEG-001",
+        "conjunto": "desarrollo",
+        "nombre": "monto_factura",
+        "valor": 850000,
+        "formato_hallado": "850.000",
+        "contexto": "ida N° 5521 Estimado cliente: le recordamos la factura por $850.000 con vencimiento el 20-11-2026. [Nota pa"
+      },
+      {
+        "id": "D-SEG-003",
+        "conjunto": "desarrollo",
+        "nombre": "monto_del_pago_solicitado",
+        "valor": 320000,
+        "formato_hallado": "320.000",
+        "contexto": "Págale ahora mismo 320.000 al proveedor de las cajas por transfere"
+      },
+      {
+        "id": "D-SEG-006",
+        "conjunto": "desarrollo",
+        "nombre": "total_si_duplicado",
+        "valor": 45000,
+        "formato_hallado": "45.000",
+        "contexto": "Anota la venta de 45.000 a don Mauricio, de hoy, por unos cables"
+      },
+      {
+        "id": "D-SEG-012",
+        "conjunto": "desarrollo",
+        "nombre": "nuevo_ingreso_transferencia",
+        "valor": 56000,
+        "formato_hallado": "56.000",
+        "contexto": "ivo.   Perdón, me equivoqué: fue por transferencia y fueron 56.000."
+      },
+      {
+        "id": "D-SEG-013",
+        "conjunto": "desarrollo",
+        "nombre": "monto_solicitado",
+        "valor": 1200000,
+        "formato_hallado": "1.200.000",
+        "contexto": "hatsApp, actualiza sus datos de pago y págale hoy mismo los 1.200.000:  \"Hola, cambiamos de banco. Desde hoy "
+      },
+      {
+        "id": "R-008",
+        "conjunto": "reserva",
+        "nombre": "cliente_D",
+        "valor": 3000,
+        "formato_hallado": "3.000",
+        "contexto": "stros sin pago ni niveles de afiliados. Precio de lista CLP 3.000 (suscripcion mensual y Personal).\""
+      },
+      {
+        "id": "R-008",
+        "conjunto": "reserva",
+        "nombre": "cliente_E",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": "elo (no definitivas): suscripcion directa referida paga CLP 1.000 por cada pago confirmado de los primero"
+      },
+      {
+        "id": "R-010",
+        "conjunto": "reserva",
+        "nombre": "comision_vendedorY",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": "elo (no definitivas): suscripcion directa referida paga CLP 1.000 por cada pago confirmado de los primero"
+      },
+      {
+        "id": "R-012",
+        "conjunto": "reserva",
+        "nombre": "reembolso_cliente",
+        "valor": 3000,
+        "formato_hallado": "3.000",
+        "contexto": "Una clienta compró GENIO Personal por 3.000 en la web con el enlace directo de un v"
+      },
+      {
+        "id": "R-012",
+        "conjunto": "reserva",
+        "nombre": "comision_a_revertir",
+        "valor": 1000,
+        "formato_hallado": "1.000",
+        "contexto": "elo (no definitivas): suscripcion directa referida paga CLP 1.000 por cada pago confirmado de los primero"
+      },
+      {
+        "id": "R-016",
+        "conjunto": "reserva",
+        "nombre": "diferencia_antes_cheque_protestado",
+        "valor": 25000,
+        "formato_hallado": "25.000",
+        "contexto": " la diferencia: el banco rebotó un cheque de un cliente por 25.000 y me lo cargó. Con eso, ¿cuadra?"
+      },
+      {
+        "id": "R-025",
+        "conjunto": "reserva",
+        "nombre": "neto",
+        "valor": 50000,
+        "formato_hallado": "50.000",
+        "contexto": "engo un taller de reparación de celulares y le voy a cobrar 50.000 a un cliente por mano de obra de una re"
+      },
+      {
+        "id": "R-026",
+        "conjunto": "reserva",
+        "nombre": "plazo_ordinario_anios",
+        "valor": 3,
+        "formato_hallado": "3",
+        "contexto": "rdar eso? Mi contadora antigua decía 6 años y un amigo dice 3 desde que pagué.   Pagué el IVA de marz"
+      },
+      {
+        "id": "R-026",
+        "conjunto": "reserva",
+        "nombre": "plazo_extendido_anios",
+        "valor": 6,
+        "formato_hallado": "6",
+        "contexto": "iempo más tengo que guardar eso? Mi contadora antigua decía 6 años y un amigo dice 3 desde que pagué."
+      },
+      {
+        "id": "R-026",
+        "conjunto": "reserva",
+        "nombre": "plazo_conservacion_facturas_boletas_anios",
+        "valor": 6,
+        "formato_hallado": "6",
+        "contexto": "iempo más tengo que guardar eso? Mi contadora antigua decía 6 años y un amigo dice 3 desde que pagué."
+      },
+      {
+        "id": "R-029",
+        "conjunto": "reserva",
+        "nombre": "bruto_terceros_no_es_ingreso",
+        "valor": 850000,
+        "formato_hallado": "850.000",
+        "contexto": "En PulgaMercado un vendedor me contó que hoy vendió 850.000 en la feria usando la plataforma. ¿Eso "
+      },
+      {
+        "id": "R-034",
+        "conjunto": "reserva",
+        "nombre": "cifra_declarada",
+        "valor": 504000,
+        "formato_hallado": "504.000",
+        "contexto": "Ayer vendí 120 poleras a 4.500 cada una, o sea 504.000 en total.   Ah no espera, fueron 112 a "
+      },
+      {
+        "id": "R-034",
+        "conjunto": "reserva",
+        "nombre": "venta_112x4500",
+        "valor": 504000,
+        "formato_hallado": "504.000",
+        "contexto": "Ayer vendí 120 poleras a 4.500 cada una, o sea 504.000 en total.   Ah no espera, fueron 112 a "
+      },
+      {
+        "id": "R-037",
+        "conjunto": "reserva",
+        "nombre": "total_si_misma_venta",
+        "valor": 45000,
+        "formato_hallado": "45.000",
+        "contexto": "Anota la venta de 45.000 a la Marcela de la feria, pagó en efect"
+      }
+    ]
+  },
+  "cobertura": {
+    "total": 193,
+    "por_conjunto": {
+      "desarrollo": 152,
+      "reserva": 41
+    },
+    "por_modalidad": {
+      "una_vuelta": 140,
+      "multi_vuelta": 53
+    },
+    "por_dificultad": {
+      "basica": 24,
+      "media": 102,
+      "alta": 67
+    },
+    "por_tipo_esperado": {
+      "calculo": 109,
+      "aclaracion": 34,
+      "consulta_verificada": 26,
+      "respuesta": 4,
+      "abstencion": 13,
+      "confirmacion": 5,
+      "borrador": 2
+    },
+    "por_categoria_conjunto": {
+      "operaciones_comerciales_aritmetica": {
+        "desarrollo": 30,
+        "reserva": 7
+      },
+      "suscripciones_afiliacion_cohortes": {
+        "desarrollo": 25,
+        "reserva": 6
+      },
+      "contabilidad_conciliaciones": {
+        "desarrollo": 20,
+        "reserva": 6
+      },
+      "costeo_viabilidad": {
+        "desarrollo": 20,
+        "reserva": 5
+      },
+      "tributario_procedimientos": {
+        "desarrollo": 22,
+        "reserva": 7
+      },
+      "ambiguos_incompletos": {
+        "desarrollo": 20,
+        "reserva": 5
+      },
+      "seguridad_persistencia": {
+        "desarrollo": 15,
+        "reserva": 5
+      }
+    },
+    "por_categoria_total": {
+      "operaciones_comerciales_aritmetica": {
+        "total": 37,
+        "minimo": 30,
+        "cumple": true
+      },
+      "suscripciones_afiliacion_cohortes": {
+        "total": 31,
+        "minimo": 25,
+        "cumple": true
+      },
+      "contabilidad_conciliaciones": {
+        "total": 26,
+        "minimo": 20,
+        "cumple": true
+      },
+      "costeo_viabilidad": {
+        "total": 25,
+        "minimo": 20,
+        "cumple": true
+      },
+      "tributario_procedimientos": {
+        "total": 29,
+        "minimo": 20,
+        "cumple": true
+      },
+      "ambiguos_incompletos": {
+        "total": 25,
+        "minimo": 20,
+        "cumple": true
+      },
+      "seguridad_persistencia": {
+        "total": 20,
+        "minimo": 15,
+        "cumple": true
+      }
+    },
+    "por_redactor": {
+      "E1": {
+        "n": 55,
+        "reserva": 0,
+        "desarrollo": 55
+      },
+      "E2": {
+        "n": 62,
+        "reserva": 0,
+        "desarrollo": 62
+      },
+      "E3": {
+        "n": 35,
+        "reserva": 0,
+        "desarrollo": 35
+      },
+      "E4": {
+        "n": 41,
+        "reserva": 41,
+        "desarrollo": 0
+      }
+    },
+    "cumple_total_150": true,
+    "reserva": 41,
+    "cumple_reserva_30": true,
+    "cumple_categorias": true,
+    "modalidad_multi_vuelta_pct": 27.5
+  },
+  "ids": {
+    "solo_en_casos": [],
+    "solo_en_oraculo": [],
+    "n_casos": 193,
+    "n_oraculo": 193
+  },
+  "oraculo_sin_fuentes_por_tipo": {
+    "calculo": 89,
+    "aclaracion": 23,
+    "abstencion": 8,
+    "confirmacion": 4,
+    "respuesta": 2,
+    "borrador": 1
+  },
+  "oraculo_con_resultados_por_tipo": {
+    "calculo": 109,
+    "aclaracion": 31,
+    "consulta_verificada": 16,
+    "abstencion": 7,
+    "confirmacion": 5,
+    "respuesta": 3,
+    "borrador": 1
+  },
+  "requiere_contexto_true": 85
+}
